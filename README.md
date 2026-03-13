@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Muhammad Tauqeer Ul Hassan 👋
 
-<!--
-**tauqeer018/tauqeer018** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bachelor's student at **CUST** | Competitive Programmer | Cybersecurity Enthusiast
 
-Here are some ideas to get you started:
+### 💻 About Me
+- 🧠 **C++ & DSA:** I've completed Data Structures and Algorithms. Now focusing on practicing logic for competitive programming.
+- 🏆 **ICPC 2026:** Represented CUST at the Regional Finals in GIKI.
+- 🛡️ **Security:** Learning Red Teaming. Currently working with **Kali Linux**, **Nmap**, and **Wireshark**.
+- 🐍 **Python:** Using it for basic networking and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ My Toolbox
+- **Languages:** C++, Python
+- **OS:** Kali Linux, Ubuntu
+- **Tools:** Nmap, Wireshark, GPG, OpenSSL
+- **Setup:** Custom ZSH terminal on Linux.
+
+---
+
+### 📬 Connect with me:
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammadtauqeerulhassan/)
